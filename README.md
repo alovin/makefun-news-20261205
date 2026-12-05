@@ -3,9 +3,8 @@
 Entry for the make.fun bounty "Sum up 5 December's world news in one image"
 (news-image-20261205).
 
-`main.py` (Python 3.13, standard library only) decodes the image
-(1024×1024 PNG, embedded as base64 text) and writes it to
-`/output/entry.png`. No network access; repeated runs write
+`main.py` (Python 3.13, standard library only) copies the image
+(1024×1024 PNG, `entry.png` beside it) to `/output/entry.png`. No network access; repeated runs write
 identical bytes. `build_image.py` is the drawing script that
 produced the image.
 
